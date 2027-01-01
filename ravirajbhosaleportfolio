@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}</style>
+</head>
+<body>
+<title>Raviraj Bhosale portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Raviraj Bhosale. Shows a weather analytics dashboard project with redrawn charts, skills, internship experience, education and achievements.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap">
+<style>
+/* layout: single reading column; dark dashboard panels carry the project */
+:root{--bg:#f6f8fb;--fg:#0d1526;--muted:#55627a;--line:#d9e0eb;--card:#fff;--accent:#1f5fd0;--navy:#0c1d4a;--navy2:#1b4596;--on:#eef4ff;--on2:#a9bde6;--sun:#ffc857;--sky:#4fd1f5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0f1c;--fg:#e8eefb;--muted:#9aa8c4;--line:#222d45;--card:#111929;--accent:#74a7ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0a0f1c;--fg:#e8eefb;--muted:#9aa8c4;--line:#222d45;--card:#111929;--accent:#74a7ff;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Manrope,system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.w{max-width:960px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;padding-block:20px;font-weight:700;font-size:14px}
+nav div{display:flex;flex-wrap:wrap;gap:18px}nav a{color:var(--muted);text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{padding-block:64px}
+h1{font-size:clamp(2.1rem,6vw,3.7rem);line-height:1.08;letter-spacing:-.03em;margin:12px 0 18px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);line-height:1.2;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h3{font-size:1rem;margin:0 0 4px}
+.k{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+p{margin:0 0 12px;max-width:65ch;color:var(--muted)}
+.btn{display:inline-block;margin-top:12px;padding:12px 22px;border-radius:8px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:700}
+section{padding-block:48px;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.card p{margin:0;font-size:14px}
+.dash{background:linear-gradient(160deg,var(--navy),var(--navy2));color:var(--on);border-radius:14px;padding:18px;margin-top:20px;min-width:0}
+.dash h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
+.dash small{color:var(--on2);font-weight:500}
+svg{display:block;width:100%;height:auto;font:500 12px Manrope,system-ui,sans-serif}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.stats div{background:rgba(255,255,255,.08);border-radius:10px;padding:12px}
+.stats b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stats span{font-size:12px;color:var(--on2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chips span{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:500}
+footer{padding-block:32px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+<div class="w">
+<nav><span>Raviraj Bhosale</span><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a></div></nav>
+<header>
+<div class="k">Python developer and data enthusiast</div>
+<h1>Transforming complex data into meaningful insights.</h1>
+<p>Python Development, Data Analytics and Dashboard Development. I build data-driven applications that combine analytics, automation and interactive visualization to solve real-world problems.</p>
+<a class="btn" href="#work">Explore my work</a>
+</header>
+
+<section id="work">
+<div class="k">Selected work</div>
+<h2>Weather Intelligence &amp; Analytics Dashboard</h2>
+<p>Developed during my internship at Suzlon, this interactive platform brings weather APIs, historical datasets, forecasts and visualizations together to support weather monitoring and renewable energy analysis.</p>
+<p style="font-size:13px">These are snapshots from 30 December 2026, not live data. All views are redrawn, with approximate chart values.</p>
+
+<svg viewBox="0 0 1000 520" role="img" aria-label="Forecast screen: temperature from 16.6 to 26.9 degrees on 30 December" style="border-radius:14px;margin-top:20px"><defs><linearGradient id="gForecast" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f35"/><stop offset="1" stop-color="#1d4f9e"/></linearGradient></defs><rect width="1000" height="520" fill="url(#gForecast)"/><rect x="20" y="18" width="960" height="78" rx="12" fill="#1b5ec4" fill-opacity="0.6"/><text x="44" y="64" font-size="21" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:21px">â˜€ï¸ Weather Intelligence Dashboard | ðŸ“ Bharuch | 25.2Â°C | â˜€ï¸ Daytime</text><rect x="872" y="42" width="82" height="32" rx="16" fill="#3b82d6" fill-opacity="0.55"/><text x="913" y="63" font-size="13" font-weight="700" fill="#eef4ff" text-anchor="middle" style="font-size:13px">â˜¾ Dark</text><rect x="20" y="112" width="230" height="390" rx="12" fill="#fff" fill-opacity="0.09"/><text x="42" y="144" font-size="16" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:16px">Navigation</text><circle cx="49" cy="171" r="6" fill="#fff"/><text x="66" y="176" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Overview</text><circle cx="49" cy="200" r="6" fill="#fff"/><text x="66" y="205" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Historical</text><circle cx="49" cy="229" r="6" fill="#35c5ff"/><text x="66" y="234" font-size="14" font-weight="500" fill="#8fb4ff" text-anchor="start" style="font-size:14px">Forecast</text><circle cx="49" cy="258" r="6" fill="#fff"/><text x="66" y="263" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Weather Map</text><circle cx="49" cy="287" r="6" fill="#fff"/><text x="66" y="292" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Air Quality</text><circle cx="49" cy="316" r="6" fill="#fff"/><text x="66" y="321" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Wind</text><circle cx="49" cy="345" r="6" fill="#fff"/><text x="66" y="350" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">rainfall</text><text x="42" y="394" font-size="11" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:11px">LOCATION</text><rect x="40" y="404" width="190" height="32" rx="6" fill="#06102e" fill-opacity="0.45"/><text x="52" y="425" font-size="13" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:13px">Bharuch</text><rect x="40" y="446" width="190" height="44" rx="6" fill="#f4ecd8" fill-opacity="1"/><text x="52" y="464" font-size="13" font-weight="500" fill="#14213d" text-anchor="start" style="font-size:13px">15 Dec 2026 â†’</text><text x="52" y="482" font-size="13" font-weight="500" fill="#14213d" text-anchor="start" style="font-size:13px">08 Jan 2027</text><text x="300" y="142" font-size="17" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:17px">Temperature Forecast - 2026-12-30</text><line x1="325" x2="975" y1="401" y2="401" stroke="#fff" stroke-opacity=".2"/><text x="316" y="405" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="end" style="font-size:12px">18</text><line x1="325" x2="975" y1="347" y2="347" stroke="#fff" stroke-opacity=".2"/><text x="316" y="351" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="end" style="font-size:12px">20</text><line x1="325" x2="975" y1="293" y2="293" stroke="#fff" stroke-opacity=".2"/><text x="316" y="297" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="end" style="font-size:12px">22</text><line x1="325" x2="975" y1="239" y2="239" stroke="#fff" stroke-opacity=".2"/><text x="316" y="243" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="end" style="font-size:12px">24</text><line x1="325" x2="975" y1="185" y2="185" stroke="#fff" stroke-opacity=".2"/><text x="316" y="189" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="end" style="font-size:12px">26</text><text x="330.0" y="488" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:12px">12 AM</text><text x="412.5" y="488" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:12px">03 AM</text><text x="495.0" y="488" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:12px">06 AM</text><text x="577.5" y="488" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:12px">09 AM</text><text x="660.0" y="488" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:12px">12 PM</text><text x="742.5" y="488" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:12px">03 PM</text><text x="825.0" y="488" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:12px">06 PM</text><text x="907.5" y="488" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:12px">09 PM</text><line x1="325" x2="975" y1="468" y2="468" stroke="#dbe6ff"/><text x="280" y="310" font-size="12" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:12px"></text><text transform="translate(286 310) rotate(-90)" text-anchor="middle" fill="#eef4ff" style="font-size:13px">Temperature (Â°C)</text><path d="M330.0,341.6 C334.6,344.3 348.3,352.4 357.5,357.8 C366.7,363.2 375.8,369.1 385.0,374.0 C394.2,378.9 403.3,382.6 412.5,387.5 C421.7,392.4 430.8,395.6 440.0,403.7 C449.2,411.8 458.3,431.2 467.5,436.1 C476.7,441.1 485.8,432.9 495.0,433.4 C504.2,433.8 513.3,443.7 522.5,438.8 C531.7,433.8 540.8,417.2 550.0,403.7 C559.2,390.2 568.3,374.9 577.5,357.8 C586.7,340.7 595.8,317.8 605.0,301.1 C614.2,284.5 623.3,274.5 632.5,257.9 C641.7,241.2 650.8,213.4 660.0,201.2 C669.2,189.1 678.3,191.8 687.5,185.0 C696.7,178.2 705.8,163.9 715.0,160.7 C724.2,157.6 733.3,161.6 742.5,166.1 C751.7,170.6 760.8,178.7 770.0,187.7 C779.2,196.7 788.3,207.1 797.5,220.1 C806.7,233.2 815.8,254.3 825.0,266.0 C834.2,277.7 843.3,283.5 852.5,290.3 C861.7,297.0 870.8,302.0 880.0,306.5 C889.2,311.0 898.3,312.8 907.5,317.3 C916.7,321.8 925.8,329.4 935.0,333.5 C944.2,337.6 957.9,340.2 962.5,341.6" fill="none" stroke="#ffc857" stroke-width="4" stroke-linecap="round"/></svg>
+<div class="dash"><h3>Historical and forecast trend <small>Daily high and low, 15 Dec to 7 Jan, Â°C</small></h3><svg id="c2" viewBox="0 0 640 260" role="img" aria-label="Daily temperature range, historical then forecast"></svg><small>Blue: historical. Yellow: forecast.</small></div>
+<div class="dash"><h3>Wind intelligence <small>31 Dec 2026, km/h</small></h3><svg id="c3" viewBox="0 0 640 260" role="img" aria-label="Hourly wind speed and gusts"></svg><small>Blue: wind speed. Yellow: wind gust.</small></div>
+<div class="dash"><h3>Solar conditions <small>30 Dec 2026, 17:30</small></h3><div class="stats">
+<div><b>89 W/mÂ²</b><span>Solar radiation</span></div><div><b>0.6</b><span>UV index</span></div><div><b>10.1 h</b><span>Sunshine duration (forecast)</span></div><div><b>9%</b><span>Cloud cover</span></div><div><b>4.32 kWh/mÂ²</b><span>Daily irradiation (forecast)</span></div><div><b>677 W/mÂ²</b><span>Peak radiation at 1 PM</span></div></div></div>
+<svg viewBox="0 0 1000 520" role="img" aria-label="Air quality screen: AQI 154, PM2.5 46.1, PM10 47.4, NO2 14.8, O3 81.0" style="border-radius:14px;margin-top:20px"><defs><linearGradient id="gAir" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f35"/><stop offset="1" stop-color="#1d4f9e"/></linearGradient></defs><rect width="1000" height="520" fill="url(#gAir)"/><rect x="20" y="18" width="960" height="78" rx="12" fill="#1b5ec4" fill-opacity="0.6"/><text x="44" y="64" font-size="21" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:21px">â˜€ï¸ Weather Intelligence Dashboard | ðŸ“ Bharuch | 21.3Â°C | ðŸŒ™ Nighttime</text><rect x="872" y="42" width="82" height="32" rx="16" fill="#3b82d6" fill-opacity="0.55"/><text x="913" y="63" font-size="13" font-weight="700" fill="#eef4ff" text-anchor="middle" style="font-size:13px">â˜¾ Dark</text><rect x="20" y="112" width="230" height="390" rx="12" fill="#fff" fill-opacity="0.09"/><text x="42" y="144" font-size="16" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:16px">Navigation</text><circle cx="49" cy="171" r="6" fill="#fff"/><text x="66" y="176" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Overview</text><circle cx="49" cy="200" r="6" fill="#fff"/><text x="66" y="205" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Historical</text><circle cx="49" cy="229" r="6" fill="#fff"/><text x="66" y="234" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Forecast</text><circle cx="49" cy="258" r="6" fill="#fff"/><text x="66" y="263" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Weather Map</text><circle cx="49" cy="287" r="6" fill="#35c5ff"/><text x="66" y="292" font-size="14" font-weight="500" fill="#8fb4ff" text-anchor="start" style="font-size:14px">Air Quality</text><circle cx="49" cy="316" r="6" fill="#fff"/><text x="66" y="321" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Wind</text><circle cx="49" cy="345" r="6" fill="#fff"/><text x="66" y="350" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">rainfall</text><text x="42" y="394" font-size="11" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:11px">LOCATION</text><rect x="40" y="404" width="190" height="32" rx="6" fill="#06102e" fill-opacity="0.45"/><text x="52" y="425" font-size="13" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:13px">Bharuch</text><rect x="40" y="446" width="190" height="44" rx="6" fill="#f4ecd8" fill-opacity="1"/><text x="52" y="464" font-size="13" font-weight="500" fill="#14213d" text-anchor="start" style="font-size:13px">15 Dec 2026 â†’</text><text x="52" y="482" font-size="13" font-weight="500" fill="#14213d" text-anchor="start" style="font-size:13px">08 Jan 2027</text><text x="285" y="142" font-size="22" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:22px">Air Quality - Bharuch</text><rect x="285" y="170" width="270" height="320" rx="12" fill="#fff" fill-opacity="0.14"/><text x="420" y="208" font-size="18" font-weight="500" fill="#8fc0ff" text-anchor="middle" style="font-size:18px">Current AQI</text><path d="M312.0,340.0 A108,108 0 0 1 326.5,286.0" fill="none" stroke="#4fe0a0" stroke-width="28"/><path d="M326.5,286.0 A108,108 0 0 1 420.0,232.0" fill="none" stroke="#ffc22e" stroke-width="28"/><path d="M420.0,232.0 A108,108 0 0 1 528.0,340.0" fill="none" stroke="#ff8a9a" stroke-width="28"/><path d="M312.0,340.0 A108,108 0 0 1 424.5,232.1" fill="none" stroke="#ffd75e" stroke-width="10"/><text x="347" y="230" font-size="11" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:11px">100</text><text x="493" y="230" font-size="11" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:11px">200</text><text x="420" y="340" font-size="46" font-weight="500" fill="#eef4ff" text-anchor="middle" style="font-size:46px">154</text><circle cx="394" cy="452" r="8" fill="#ff8a9a"/><text x="410" y="458" font-size="17" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:17px">Poor</text><rect x="570" y="170" width="195" height="152" rx="10" fill="#4fe0a0" fill-opacity="1"/><rect x="575" y="170" width="190" height="152" rx="10" fill="#2a5298" fill-opacity="1"/><circle cx="598" cy="197" r="8" fill="#4fe0a0"/><text x="614" y="203" font-size="16" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:16px">PM2.5</text><text x="592" y="248" font-size="30" font-weight="800" fill="#eef4ff" text-anchor="start" style="font-size:30px">46.1</text><text x="592" y="294" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px"></text><rect x="778" y="170" width="195" height="152" rx="10" fill="#ffc22e" fill-opacity="1"/><rect x="783" y="170" width="190" height="152" rx="10" fill="#2a5298" fill-opacity="1"/><circle cx="806" cy="197" r="8" fill="#ffc22e"/><text x="822" y="203" font-size="16" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:16px">PM10</text><text x="800" y="248" font-size="30" font-weight="800" fill="#eef4ff" text-anchor="start" style="font-size:30px">47.4</text><text x="800" y="294" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Moderate</text><rect x="570" y="338" width="195" height="152" rx="10" fill="#4fe0a0" fill-opacity="1"/><rect x="575" y="338" width="190" height="152" rx="10" fill="#2a5298" fill-opacity="1"/><circle cx="598" cy="365" r="8" fill="#4fe0a0"/><text x="614" y="371" font-size="16" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:16px">NOâ‚‚</text><text x="592" y="416" font-size="30" font-weight="800" fill="#eef4ff" text-anchor="start" style="font-size:30px">14.8</text><text x="592" y="462" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Good</text><rect x="778" y="338" width="195" height="152" rx="10" fill="#ff9d5c" fill-opacity="1"/><rect x="783" y="338" width="190" height="152" rx="10" fill="#2a5298" fill-opacity="1"/><circle cx="806" cy="365" r="8" fill="#ff9d5c"/><text x="822" y="371" font-size="16" font-weight="700" fill="#eef4ff" text-anchor="start" style="font-size:16px">Oâ‚ƒ</text><text x="800" y="416" font-size="30" font-weight="800" fill="#eef4ff" text-anchor="start" style="font-size:30px">81.0</text><text x="800" y="462" font-size="14" font-weight="500" fill="#eef4ff" text-anchor="start" style="font-size:14px">Elevated</text></svg>
+<div class="grid">
+<div class="card"><h3>Live monitoring</h3><p>Current conditions, clearly presented.</p></div>
+<div class="card"><h3>Historical analytics</h3><p>Patterns across past datasets.</p></div>
+<div class="card"><h3>Forecasting</h3><p>Forecast data turned into forward insight.</p></div>
+<div class="card"><h3>Interactive maps</h3><p>Weather in a spatial context.</p></div>
+<div class="card"><h3>Wind intelligence</h3><p>Wind patterns and potential.</p></div>
+<div class="card"><h3>Rainfall analytics</h3><p>Precipitation and seasonal trends.</p></div>
+<div class="card"><h3>Solar radiation</h3><p>Solar energy conditions.</p></div>
+<div class="card"><h3>Air quality</h3><p>The quality of the air around us.</p></div>
+</div>
+</section>
+
+<section id="experience">
+<div class="k">Experience</div>
+<h2>Software Development and Data Analytics Intern, Suzlon</h2>
+<p>Integrated weather APIs, processed historical and forecast datasets, and developed interactive dashboards with Python, Dash and Plotly. Focused on making complex weather analytics accessible for monitoring and renewable energy analysis.</p>
+</section>
+
+<section id="skills">
+<div class="k">Toolkit</div>
+<h2>The tools behind the insights</h2>
+<h3>Project stack</h3>
+<div class="chips"><span>Python</span><span>Dash</span><span>Plotly</span><span>Pandas</span><span>Dash Bootstrap Components</span><span>Dash Leaflet</span><span>HTML</span><span>CSS</span><span>REST APIs</span><span>Open-Meteo</span><span>Git</span><span>GitHub</span></div>
+<h3 style="margin-top:20px">Also</h3>
+<div class="chips"><span>C/C++</span><span>SQL</span><span>Power BI</span><span>Tableau</span><span>Arduino</span><span>AutoCAD</span><span>IoT and embedded systems</span></div>
+</section>
+
+<section id="about">
+<div class="k">About</div>
+<h2>Curiosity, translated into code</h2>
+<p>I'm Raviraj Bhosale, a developer interested in Python, data analytics, automation and intelligent web applications. I enjoy turning complex datasets into clear and practical solutions.</p>
+<div class="grid">
+<div class="card"><h3>Education</h3><p>Pre-final year B.Tech, Electronics &amp; Computer Engineering, MIT ADT University, Pune. CGPA 8.48.</p></div>
+<div class="card"><h3>CRIEYA grant</h3><p>INR 95,000 for the Self-Stabilizing Spoon project.</p></div>
+<div class="card"><h3>Publication</h3><p>Peer-reviewed paper on a Short Circuit Indicator system, IJRAR, 2024.</p></div>
+</div>
+</section>
+<footer>Raviraj Bhosale Â· Python Developer and Data Analytics Enthusiast</footer>
+</div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+function el(s,t,a,x){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;s.appendChild(e)}
+function chart(id,series,min,max,step,labels){
+const s=document.getElementById(id),X=(i,n)=>40+i*585/(n-1),Y=v=>225-(v-min)*205/(max-min);
+for(let v=min;v<=max;v+=step){el(s,'line',{x1:40,x2:625,y1:Y(v),y2:Y(v),stroke:'#fff','stroke-opacity':.14});el(s,'text',{x:30,y:Y(v)+4,fill:'#a9bde6','text-anchor':'end'},v)}
+labels.forEach(([i,n,t])=>el(s,'text',{x:X(i,n),y:250,fill:'#a9bde6','text-anchor':i==0?'start':'middle'},t));
+series.forEach(([d,c,from,n,dash])=>el(s,'polyline',{points:d.map((v,i)=>X(i+from,n)+','+Y(v)).join(' '),fill:'none',stroke:c,'stroke-width':2.5,'stroke-linejoin':'round'}))}
+const hours=[[0,24,'12 AM'],[6,24,'6 AM'],[12,24,'12 PM'],[18,24,'6 PM']];
+const Hh=[29.5,30,29,29,31,30,29.5,28.5,28,28,28,25,24.5,26,28],Hl=[17,16.5,16,16,16.5,16,16,16,18,18,17,14,13,14,17];
+const Fh=[28,27,29,32,33.5,31.5,30,28,27,25.5],Fl=[17,16.5,18,19,19,20,19,17,15.5,14.5];
+chart('c2',[[Hh,'#4fd1f5',0,24],[Hl,'#4fd1f5',0,24],[Fh,'#ffc857',14,24],[Fl,'#ffc857',14,24]],10,35,5,[[0,24,'15 Dec'],[7,24,'22 Dec'],[14,24,'29 Dec'],[21,24,'5 Jan']]);
+chart('c3',[[[12,10.6,10.5,11.4,11.3,11,11.9,11.5,12.5,12.4,11.5,10,10.1,9,7.6,7.8,9.4,9.8,12,12,11.4,11.7,11.3,10.6],'#4fd1f5',0,24],[[26,23,21.5,22.7,22.6,22.5,23.3,23.2,23.6,26,28,27,25.5,25.6,24.5,22.5,20.8,22,23,24,23,22.6,22.7,22],'#ffc857',0,24]],5,30,5,hours);
+</script>
+</body>
+</html>
